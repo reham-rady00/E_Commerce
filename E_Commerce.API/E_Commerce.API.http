@@ -1,0 +1,18 @@
+@E_Commerce.API_HostAddress = http://localhost:5014
+
+
+###
+GET {{E_Commerce.API_HostAddress}}/api/Products
+Accept: application/json
+
+###
+GET {{E_Commerce.API_HostAddress}}/api/Products/1
+Accept: application/json
+
+###
+GET {{E_Commerce.API_HostAddress}}/api/Products/types
+Accept: application/json
+
+###
+GET {{E_Commerce.API_HostAddress}}/api/Products/brands
+Accept: application/json
